@@ -3,7 +3,7 @@
 An interactive dashboard analyzing BMW vehicle sales, profitability, pricing, and regional performance from **2010 to 2024**.
 
 ## Dashboard Preview
-![BMW Cars Sales Dashboard](bmw-dashboard.jpeg)
+![BMW Cars Sales Dashboard](dashboard.jpeg)
 
 ## Key Metrics Highlighted
 - **Total Sales:** $253.38M
